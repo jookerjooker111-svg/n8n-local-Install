@@ -1,0 +1,21 @@
+INSTALLATION N8N EN 1 CLIC
+==========================
+
+1️⃣ Ouvre PowerShell **en tant qu’administrateur**.
+
+2️⃣ Navigue vers le dossier où se trouvent les fichiers du package ZIP :
+
+   cd "chemin\vers\le\dossier"
+
+3️⃣ Exécute la commande suivante pour créer l’exécutable :
+
+   powershell -ExecutionPolicy Bypass -Command "Install-Module -Name ps2exe -Scope CurrentUser -Force; Invoke-ps2exe .\install_n8n.ps1 .\install_n8n.exe -noConsole"
+
+4️⃣ Résultat :
+
+   ✅ Un fichier install_n8n.exe sera créé.
+   ✅ Double-clique dessus pour installer n8n automatiquement.
+   ✅ n8n sera lancé automatiquement au prochain démarrage de Windows.
+
+---
+Astuce : Tu peux supprimer le fichier .ps1 après la création du .exe si tu veux.
